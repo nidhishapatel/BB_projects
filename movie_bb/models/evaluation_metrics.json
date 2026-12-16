@@ -1,0 +1,63 @@
+{
+  "rmse_baseline": 1.0342,
+  "mae_baseline": 0.8179,
+  "rmse_user_knn": 0.8754,
+  "mae_user_knn": 0.665,
+  "best_hybrid_model": "Hybrid (alpha=0.3)",
+  "best_hybrid_precision_at_10": 0.2214,
+  "best_hybrid_recall_at_10": 0.2225,
+  "best_hybrid_hit_rate_at_10": 0.7824,
+  "evaluated_users": 602,
+  "train_ratings": 55906,
+  "test_ratings": 14287,
+  "models": [
+    {
+      "Model": "Collaborative (User-KNN)",
+      "Precision@10": 0.193,
+      "Recall@10": 0.1999,
+      "F1@10": 0.1964,
+      "Hit_Rate@10": 0.7442,
+      "Catalog_Coverage": 0.0784
+    },
+    {
+      "Model": "Hybrid (alpha=0.2)",
+      "Precision@10": 0.2151,
+      "Recall@10": 0.218,
+      "F1@10": 0.2165,
+      "Hit_Rate@10": 0.7757,
+      "Catalog_Coverage": 0.0871
+    },
+    {
+      "Model": "Hybrid (alpha=0.3)",
+      "Precision@10": 0.2214,
+      "Recall@10": 0.2225,
+      "F1@10": 0.222,
+      "Hit_Rate@10": 0.7824,
+      "Catalog_Coverage": 0.0967
+    },
+    {
+      "Model": "Hybrid (alpha=0.5)",
+      "Precision@10": 0.2151,
+      "Recall@10": 0.2224,
+      "F1@10": 0.2187,
+      "Hit_Rate@10": 0.7757,
+      "Catalog_Coverage": 0.1259
+    },
+    {
+      "Model": "Hybrid (alpha=0.7)",
+      "Precision@10": 0.1608,
+      "Recall@10": 0.1769,
+      "F1@10": 0.1685,
+      "Hit_Rate@10": 0.7392,
+      "Catalog_Coverage": 0.1751
+    },
+    {
+      "Model": "Content-Based (TF-IDF)",
+      "Precision@10": 0.0409,
+      "Recall@10": 0.0496,
+      "F1@10": 0.0448,
+      "Hit_Rate@10": 0.304,
+      "Catalog_Coverage": 0.2605
+    }
+  ]
+}
